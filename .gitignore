@@ -1,0 +1,16 @@
+# Build output
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+scheduler
+
+# Editor settings
+.vscode/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
